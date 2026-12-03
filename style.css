@@ -1,0 +1,53 @@
+:root{--bg:#f3f6f8;--surface:#fff;--ink:#12202e;--muted:#55646f;--line:#d5dde3;--accent:#17805a;--accent-soft:#e1f3ec;--link:#0b5cad}
+@media (prefers-color-scheme:dark){:root{--bg:#0e161d;--surface:#16212b;--ink:#e8eef2;--muted:#9aa9b4;--line:#2a3945;--accent:#4cc79a;--accent-soft:#143328;--link:#7ab8f5}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:-.02em}
+h2{font-size:1.5rem;margin-top:2.2rem}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.25rem}
+header.top{border-bottom:1px solid var(--line);background:var(--surface);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font:700 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:.25rem}
+nav a{color:var(--muted);text-decoration:none;padding:.3rem .7rem;border-radius:6px;font-size:.95rem}
+nav a:hover{color:var(--ink);background:var(--bg)}
+nav a[aria-current=page]{color:var(--accent);background:var(--accent-soft);font-weight:600}
+main{padding:2.5rem 0 3rem}
+.lead{color:var(--muted);max-width:60ch;font-size:1.1rem}
+.hero{display:grid;grid-template-columns:1fr 260px;gap:2.5rem;align-items:center;margin-bottom:2rem}
+.hero img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:.9rem;padding:.2rem .7rem;border-radius:99px;margin-bottom:1rem}
+.facts{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;color:var(--muted);margin:1rem 0 0;padding:0;list-style:none}
+.platforms{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1rem}
+.platform{display:flex;align-items:center;gap:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;color:var(--ink);text-decoration:none;font-weight:600}
+.platform:hover{border-color:var(--accent)}
+.platform img{height:32px;width:32px;object-fit:contain;border-radius:6px;background:#fff}
+.cols{display:grid;grid-template-columns:2fr 1fr;gap:2.5rem}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.25rem 1.5rem}
+.panel h2{margin-top:0}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:.6rem 0;border-top:1px solid var(--line)}
+ul.clean li:first-child{border-top:0}
+.fig{width:100%;max-height:340px;object-fit:cover;border-radius:10px;border:1px solid var(--line);margin:1.5rem 0}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:1.5rem 0}
+.stat div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem}
+.stat b{display:block;font:700 1.9rem "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.9rem}
+.club{display:flex;gap:1.25rem;align-items:flex-start;padding:1.25rem 0;border-top:1px solid var(--line)}
+.club:first-of-type{border-top:0}
+.club img{width:96px;height:96px;object-fit:contain;background:#fff;border-radius:10px;border:1px solid var(--line);flex:none}
+.club h3{margin-bottom:.2rem}
+form{display:grid;gap:1rem;max-width:520px}
+label{font-weight:600;display:grid;gap:.3rem}
+input,textarea{font:inherit;padding:.65rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.btns{display:flex;gap:.6rem}
+button,.btn{font:600 1rem inherit;font-family:inherit;padding:.65rem 1.3rem;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;text-decoration:none}
+@media (prefers-color-scheme:dark){button,.btn{color:#08130e}}
+button[type=reset]{background:transparent;color:var(--ink);border-color:var(--line)}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.95rem}
+@media (max-width:720px){.hero,.cols{grid-template-columns:1fr}.hero img{max-width:240px;order:-1}.club{flex-direction:column}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
